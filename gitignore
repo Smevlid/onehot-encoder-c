@@ -1,0 +1,23 @@
+# Derlenmiş dosyalar
+*.o
+*.out
+*.exe
+onehot
+
+# Çıktı dosyaları
+embeddings.txt
+
+# IDE ve editör dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Debug dosyaları
+*.dSYM/
+*.log
